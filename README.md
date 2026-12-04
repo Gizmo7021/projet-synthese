@@ -42,7 +42,7 @@ Ce qui est important pour ce public : ...
     - Phase 1 : ... (transition : ...)
     - Phase 2 : ... (transition : ...)
 - **L'agentivité** (quels choix significatifs a le joueur ?) : ...
-- **La narration** (personnage, désir, besoin, lien avec la mécanique cœur) : Oswald Percival Lilpholt/Olivia Penelope Lithcroft. Le joueur peut choisir si il veut jouer un gars ou une fille en plus de choisir l'ethnicité et les vêtements. Anyway, le personnage principale est une personne agée d'au moins une vingtaine d'année qui a perdu son oncle dans de mystérieuses circonstances. Il est muet et
+- **La narration** (personnage, désir, besoin, lien avec la mécanique cœur) : Oswald Percival Lilpholt/Olivia Penelope Lithcroft. Le joueur peut choisir si il veut jouer un gars ou une fille en plus de choisir l'ethnicité et les vêtements. Anyway, le personnage principale est une personne agée d'au moins une vingtaine d'année qui a perdu son oncle dans de mystérieuses circonstances. Il est muet et ne possède pas de background très développé pour que le joueur s'identifie à lui. Il est aussi mauvais chauffeur. Son désir: continuer et résoudre l'enquête de son oncle pour comprendre sa mort (la raison princiaple pour laquelle le jeu existe). Besoin: QUITTER ARKHAM LE PLUS RAPIDEMENT POSSIBLE!!!
 
 ### En quoi le concept répond aux attentes du public
 
