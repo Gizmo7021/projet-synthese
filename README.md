@@ -17,7 +17,7 @@ Ce qui est important pour ce public : ...
 
 | Jeu comparable | Ses forces | Ses faiblesses | Ce qui nous distingue |
 |---|---|---|---|
-| The Sinking City | open-world, importance de la santé mentale | utilisation de cultes et de Cthulhu | Le joueur n'a pas d'armes, presque aucune mention de Cthulhu |
+| The Sinking City | open-world, importance de la santé mentale, phase de combat | Utilisation de cultes et de Cthulhu, lenteur des combats | Le joueur n'a pas d'armes, presque aucune mention de Cthulhu, player customisation, se passe dans tout le Lovecraft County |
 | ... | ... | ... | ... |
 
 ## 2. Le concept
