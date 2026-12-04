@@ -17,7 +17,7 @@ Ce qui est important pour ce public : ...
 
 | Jeu comparable | Ses forces | Ses faiblesses | Ce qui nous distingue |
 |---|---|---|---|
-| ... | ... | ... | ... |
+| The Sinking City | ... | ... | ... |
 | ... | ... | ... | ... |
 
 ## 2. Le concept
