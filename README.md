@@ -25,7 +25,7 @@ Ce qui est important pour ce public : ...
 - Catégorie et genre : survival horror, open-world
 - Plateforme(s) : ...
 - Le concept en une phrase (un personnage, un objectif, un obstacle) : le protagoniste (Oswald Percival Lipholt comme nom de base) est un jeune homme qui emmenage à Arkham après la mort de son oncle. Après avoir découvert les recherches étranges de se dernier, il decide de continuer ce que son oncle à commencé et se retrouve prisonnier d'un jeu où il n'est qu'un simple pion
-- Durée d'une partie et rejouabilité (pourquoi recommencer ?) : collecter des preuves que l'on a manqué, voir si il y a eu des changements dans l'environnement (ex: la Couleur Tombée du Ciel s'est-elle propagée?, les Mi-Gos sont-ils encore présent à la ferme d'Akeley)
+- Durée d'une partie et rejouabilité (pourquoi recommencer ?) : au  moins 45-60 minute au minimum, peut être plus. Collecter des preuves que l'on a manqué, voir si il y a eu des changements dans l'environnement (ex: la Couleur Tombée du Ciel s'est-elle propagée?, les Mi-Gos sont-ils encore présent à la ferme d'Akeley)
 
 ### Les éléments importants appliqués au projet
 
