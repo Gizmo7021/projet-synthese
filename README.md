@@ -112,9 +112,9 @@ Insérez l'image ici
 
 | Palier | Récompense |
 |---|---|
-| 1 | Lovecraft County comme map de base |
-| 2 | Autres lieux à l'extérieur, mais autour du Massachussetts |
-| 3 | ... |
+| 1 | Lovecraft County comme map de bas, ce qui inclue Arkham, Innsmouth, Dunwhich, etc |
+| 2 | Autres lieux à l'extérieur, mais autour du Massachussetts, comme la ferme d'Akeley et les Catskills |
+| 3 | DLC spécial où on joue Nyarlatothep |
 
 - Promotion de la campagne (1 stratégie) : ... (pourquoi elle rejoint le public cible : ...)
 
