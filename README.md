@@ -1,6 +1,6 @@
 # Welcome to Arkham
 
-Phrase choc : ...
+Phrase choc : Le mal rampe
 
 - Type de projet : jeu vidéo
 - Auteur : Adèle Bordeleau
