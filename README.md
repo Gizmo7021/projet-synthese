@@ -1,6 +1,6 @@
 # Welcome to Arkham
 
-Phrase choc : Le mal rampe
+Phrase choc : Le chaos rampe entre nos murs
 
 - Type de projet : jeu vidéo
 - Auteur : Adèle Bordeleau
