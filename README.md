@@ -3,7 +3,7 @@
 Phrase choc : ...
 
 - Type de projet : jeu vidéo
-- Auteur : ...
+- Auteur : Adèle Bordeleau
 
 ## 1. L'analyse des besoins
 
