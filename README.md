@@ -17,7 +17,7 @@ Ce qui est important pour ce public : ...
 
 | Jeu comparable | Ses forces | Ses faiblesses | Ce qui nous distingue |
 |---|---|---|---|
-| The Sinking City | open-world, importance de la santé mentale | utilisation de cultes | Le joueur n'a pas d'armes, la santé mentale ne se regénère pas, player customisation |
+| The Sinking City | open-world, importance de la santé mentale | utilisation de cultes et de Cthulhu | Le joueur n'a pas d'armes, presque aucune mention de Cthulhu |
 | ... | ... | ... | ... |
 
 ## 2. Le concept
