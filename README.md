@@ -114,7 +114,7 @@ Insérez l'image ici
 |---|---|
 | 1 | Lovecraft County comme map de bas, ce qui inclue Arkham, Innsmouth, Dunwhich, etc |
 | 2 | Autres lieux à l'extérieur, mais autour du Massachussetts, comme la ferme d'Akeley et les Catskills |
-| 3 | DLC spécial où on joue Nyarlatothep |
+| 3 | DLC spécial où on joue Nyarlatothep, le Chaos Rampant derrière les évènements du jeu |
 
 - Promotion de la campagne (1 stratégie) : ... (pourquoi elle rejoint le public cible : ...)
 
