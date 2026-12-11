@@ -11,8 +11,7 @@ Phrase choc : Le chaos rampe entre nos murs
 
 Nommer le public cible (ex. : les joueurs de 16 à 25 ans qui aiment les jeux de plateforme difficiles) : Les joueurs de 17 à 40 ans qui aiment l'univers de Lovecraft, le survival horror sans armes (Outlast, Slender: The Arrival) et les open-world
 
-Ce qui est important pour ce public : ...
-
+Ce qui est important pour ce public : avoir peur, explorer et respecter l'oeuvre de Lovecraft
 ### La concurrence
 
 | Jeu comparable | Ses forces | Ses faiblesses | Ce qui nous distingue |
