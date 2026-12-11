@@ -127,6 +127,6 @@ Insérez l'image ici
 
 ## 8. Sources et crédits
 
-- « Titre de l'image », par ..., [Source](lien), [Licence](lien)
+- « Silent Hill 2 Live Wallpaper », par Motion Backgrounds, [Motion Backgrounds](https://motionbgs.com/silent-hill-2), [Konami Digital Entertainment Inc](https://www.konami.com/games/us/en/)
 - « Titre du son », par ..., [Source](lien), [Licence](lien)
 - Contenu généré par IA : outil et version, requête utilisée : ...
