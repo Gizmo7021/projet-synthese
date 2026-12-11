@@ -117,7 +117,7 @@ Insérez l'image ici
 | 2 | Autres lieux à l'extérieur, mais autour du Massachussetts, comme la ferme d'Akeley et les Catskills |
 | 3 | DLC spécial où on joue Nyarlatothep, le Chaos Rampant derrière les évènements du jeu |
 
-- Promotion de la campagne (1 stratégie) : ... (pourquoi elle rejoint le public cible : ...)
+- Promotion de la campagne (1 stratégie) : la publicité (pourquoi elle rejoint le public cible : je diffuserais des bande-annonces sur internet et les boutiques de plateformes (Microsoft Store, par exemple) les gamers seront probablement au courant du jeu)
 
 ## 7. La conclusion
 
