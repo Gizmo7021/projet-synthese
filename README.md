@@ -127,6 +127,7 @@ Insérez l'image ici
 
 ## 8. Sources et crédits
 
-- « Silent Hill 2 Live Wallpaper », par Motion Backgrounds, [Motion Backgrounds](https://motionbgs.com/silent-hill-2), [Konami Digital Entertainment Inc](https://www.konami.com/games/us/en/)
+- « Silent Hill 2 Live Wallpaper », par Motion Backgrounds, [Motion Backgrounds](https://motionbgs.com/), [Konami Digital Entertainment Inc](https://www.konami.com/games/us/en/)
+- « Ghost of Tsushima Resized », par Twinfinite, [Twinifinite](https://twinfinite.net/), [Sucker Punch Productions](https://www.suckerpunch.com/)
 - « Titre du son », par ..., [Source](lien), [Licence](lien)
 - Contenu généré par IA : outil et version, requête utilisée : ...
