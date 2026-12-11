@@ -23,7 +23,7 @@ Ce qui est important pour ce public : ...
 ## 2. Le concept
 
 - Catégorie et genre : survival horror, open-world
-- Plateforme(s) : ...
+- Plateforme(s) : XBox, PS, Steam
 - Le concept en une phrase (un personnage, un objectif, un obstacle) : le protagoniste (Oswald Percival Lipholt comme nom de base) est un jeune homme qui emmenage à Arkham après la mort de son oncle. Après avoir découvert les recherches étranges de se dernier, il decide de continuer ce que son oncle à commencé et se retrouve prisonnier d'un jeu où il n'est qu'un simple pion
 - Durée d'une partie et rejouabilité (pourquoi recommencer ?) : au  moins 45-60 minute au minimum, peut être plus. Collecter des preuves que l'on a manqué, voir si il y a eu des changements dans l'environnement (ex: la Couleur Tombée du Ciel s'est-elle propagée?, les Mi-Gos sont-ils encore présent à la ferme d'Akeley)
 
@@ -39,8 +39,8 @@ Ce qui est important pour ce public : ...
     - Mécanique secondaire : Trouver des collectibles, player-customisation, customisation de la maison, aller dans les commerces, s'instruire à l'Université de Miskatonic, découvrir des endroits optionels
 - **La boucle et les phases de jeu** :
     - Boucle (action → rétroaction → récompense) : ...
-    - Phase 1 : ... (transition : ...)
-    - Phase 2 : ... (transition : ...)
+    - Phase 1 : Entretiens de la maison. Oswald se réveille et peut s'occuper de la maison de son oncle. (transition : ouverture de la porte et loading screen)
+    - Phase 2 : Visite d'Arkham. Le joueur passe par Arkham pour aller à d'autres endroits. En ville, il peut inttéragir avec des habitants et visiter les commerces. Il peut acheter des décorations, des habis, des outils et de la nourriture. Il peut aussi travailler dans les commerces pour gagner de l'argent acheter plus de stuff. Il peut aussi aller à l'Université de Miskatonic pour en apprendre plus sur l'univers de Lovecraft (et découvrire le Necronomicon) (transition : ...)
 - **L'agentivité** (quels choix significatifs a le joueur ?) : ...
 - **La narration** (personnage, désir, besoin, lien avec la mécanique cœur) : Oswald Percival Lilpholt/Olivia Penelope Lithcroft. Le joueur peut choisir si il veut jouer un gars ou une fille en plus de choisir l'ethnicité et les vêtements. Anyway, le personnage principale est une personne agée d'au moins une vingtaine d'année qui a perdu son oncle dans de mystérieuses circonstances. Il est muet et ne possède pas de background très développé pour que le joueur s'identifie à lui. Il est aussi mauvais chauffeur. Son désir: continuer et résoudre l'enquête de son oncle pour comprendre sa mort (la raison princiaple pour laquelle le jeu existe). Besoin: QUITTER ARKHAM LE PLUS RAPIDEMENT POSSIBLE!!!
 
