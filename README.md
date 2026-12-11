@@ -51,7 +51,7 @@ Ce qui est important pour ce public : avoir peur, explorer et respecter l'oeuvre
 
 ## 3. La direction artistique (moodboard)
 
-Insérez l'image ici
+<img width="1920" height="1080" alt="Moodboard" src="https://github.com/user-attachments/assets/01bdecd6-61fe-4076-a074-c4c643a08cad" />
 
 - Style visuel (pixel art, 2D dessiné, 3D, etc.) et pourquoi il convient au jeu : 3D. Il s'agit d'un jeu first-person qui se passe dans les années 20. Il y a aussi des mécanique de conduite
 - Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : noir et blanc avec des teintes de vert et d'autres couleurs désaturés.
