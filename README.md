@@ -75,10 +75,9 @@ Insérez l'image ici
 ### Préproduction
 
 - Tâche : Trouver une direction artistique
-- Tâche : Lancement d'un prototype
 - Tâche : Conceptionalisation du jeu
 - Intervenants : Producteur (gestion du budget), content creator (céation artistique), game designer
-- Livrable de fin de phase : ...
+- Livrable de fin de phase : Lancement d'un prototype (demo)
 
 ### Production
 
@@ -86,7 +85,7 @@ Insérez l'image ici
 - Tâche : Création artistique (personnages, lieux, objets)
 - Tâche : Conception des niveaux
 - Intervenants : Level designer, system designer, artiste, programmeur, sound designer
-- Livrable de fin de phase : ...
+- Livrable de fin de phase : version alpha
 
 ### Postproduction
 
@@ -94,7 +93,7 @@ Insérez l'image ici
 - Tâche : Correction des bogues
 - Tâche : Lancement
 - Intervenants : testeurs, programmeur, system designer, producteur
-- Livrable de fin de phase : ...
+- Livrable de fin de phase : jeux terminé
 
 ### Opération
 
@@ -102,7 +101,7 @@ Insérez l'image ici
 - Tâche : Contenu additionnel
 - Tâche : Gestion de la communauté
 - Intervenants : programmeur, artiste, system designer, producteur, level designer, sound designer, content creator, game designer
-- Livrable (ou mesure de succès) : ...
+- Livrable (ou mesure de succès) : DLC, nouveau niveaux, mise à jour
 
 ### Les risques
 
