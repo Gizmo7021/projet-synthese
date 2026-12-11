@@ -130,4 +130,4 @@ Insérez l'image ici
 - « Silent Hill 2 Live Wallpaper », par Motion Backgrounds, [Motion Backgrounds](https://motionbgs.com/), [Konami Digital Entertainment Inc](https://www.konami.com/games/us/en/)
 - « Ghost of Tsushima Resized », par Twinfinite, [Twinifinite](https://twinfinite.net/), [Sucker Punch Productions](https://www.suckerpunch.com/)
 - « Titre du son », par ..., [Source](lien), [Licence](lien)
-- Contenu généré par IA : outil et version, requête utilisée : ...
+- Contenu généré par IA : Gemini, nano banana version 2, requête utilisée : Une affiche pour un jeu Lovecraft se passant à Arkham City dans les années 1920. L'affiche est en noir et blanc. On peut voir une voiture sur une route isolée avec Arkham à l'horizon. Il y a du brouillard et des nuages de tonnerres
