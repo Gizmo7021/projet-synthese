@@ -57,8 +57,8 @@ Insérez l'image ici
 - Style visuel (pixel art, 2D dessiné, 3D, etc.) et pourquoi il convient au jeu : 3D. Il s'agit d'un jeu first-person qui se passe dans les années 20. Il y a aussi des mécanique de conduite
 - Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : noir et blanc avec des teintes de vert et d'autres couleurs désaturés.
     - Quel est le lien avec le projet? L'idée est de donner un feeling d'un film noir et blanc des années 1920. Les teintes désaturées peuvent donner une ambiance surnaturelle. La couleur est intruse, comme si la réalité était refaite par des forces surnaturelles (ex: la Couleur)
-- Typographies (au moins 2 graisses, pour le titre et l'interface) : ...
-    - Quel est le lien avec le projet? ...
+- Typographies (au moins 2 graisses, pour le titre et l'interface) : Titre: Saintbride. 
+    - Quel est le lien avec le projet? Pour le titre, Saintbride donne un peu le feeling d'un typographie des années 20, mais en même temps elle donne une vibe un peu ancienne. Elle ressemble aussi un peu à une écriture de panneau qui dit le nom d'une ville
 - Ambiance sonore et musique : ...
 
 ## 4. La maquette
