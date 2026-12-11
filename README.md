@@ -74,18 +74,18 @@ Insérez l'image ici
 
 ### Préproduction
 
-- Tâche : Trouver une direction artistque
+- Tâche : Trouver une direction artistique
 - Tâche : Lancement d'un prototype
-- Tâche : Conception de fin de jeu
-- Intervenants : ...
+- Tâche : Conceptionalisation du jeu
+- Intervenants : Producteur (gestion du budget), content creator (céation artistique), game designer
 - Livrable de fin de phase : ...
 
 ### Production
 
 - Tâche : Programmation des mécaniques
-- Tâche : Création artistique
+- Tâche : Création artistique (personnages, lieux, objets)
 - Tâche : Conception des niveaux
-- Intervenants : ...
+- Intervenants : Level designer, system designer, artiste, programmeur, sound designer
 - Livrable de fin de phase : ...
 
 ### Postproduction
