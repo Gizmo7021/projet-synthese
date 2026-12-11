@@ -93,7 +93,7 @@ Insérez l'image ici
 - Tâche : Optimisation
 - Tâche : Correction des bogues
 - Tâche : Lancement
-- Intervenants : ...
+- Intervenants : testeurs, programmeur, system designer, producteur
 - Livrable de fin de phase : ...
 
 ### Opération
@@ -101,7 +101,7 @@ Insérez l'image ici
 - Tâche : Mise à jour
 - Tâche : Contenu additionnel
 - Tâche : Gestion de la communauté
-- Intervenants : ...
+- Intervenants : programmeur, artiste, system designer, producteur, level designer, sound designer, content creator, game designer
 - Livrable (ou mesure de succès) : ...
 
 ### Les risques
