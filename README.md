@@ -58,7 +58,7 @@ Ce qui est important pour ce public : avoir peur, explorer et respecter l'oeuvre
     - Quel est le lien avec le projet? L'idée est de donner un feeling d'un film noir et blanc des années 1920. Les teintes désaturées peuvent donner une ambiance surnaturelle. La couleur est intruse, comme si la réalité était refaite par des forces surnaturelles (ex: la Couleur)
 - Typographies (au moins 2 graisses, pour le titre et l'interface) : Titre: Prodelt Co Condensed. Interface: Old Newspaper Types. Dialogue de Nyarlatothep: R'lyehain
     - Quel est le lien avec le projet? Pour le titre, Prodelt Co Condensed donne un peu le feeling d'un typographie des années 20, mais en même temps elle donne une vibe un peu ancienne. Elle ressemble aussi un peu à une écriture de panneau qui dit le nom d'une ville. Pour l'interface, Old Newspaper Types réplique le srtyle d'un vieil article de journal. Le jeu est littéralement un jeu d'enquête. En plus, à chaque début de journée, le joueur reçoit un article de journal qui parle d'événement paranormaux. Le R'lyehain est le la langage utilisé par le culte de Cthulhu. Lorsqu'une horreur cosmique entre en connexion avec le joueur, ses dialogues sont affichés en R'lyehain
-- Ambiance sonore et musique : ...
+- Ambiance sonore et musique : Je dirais une ambiance qui donne vraiment l'impression que l'on est pas seul et quelque chose qui peut ressembler à une détresse psychologique. Je dirais une ambiance et musique similaire à Slender: The Arrival et Silent Hill. Par contre, je rajouterais beacoup de basse tonalité pour donner l'impression que quelque chose de grand et ancien est à Arkham
 
 ## 4. La maquette
 
