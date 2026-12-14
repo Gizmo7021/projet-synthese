@@ -133,3 +133,5 @@ Insérez l'image ici
 - « Ghost of Tsushima Resized », par Twinfinite, [Twinifinite](https://twinfinite.net/), [Sucker Punch Productions](https://www.suckerpunch.com/)
 - « Unspeakable - Dark Ambient Music - Immersive Lovecraftian Horror Atmosphere », par Allan Ariza [Allen Ariza](https://www.youtube.com/@AllanArizaMusic), [Dystopian Echoes](https://www.youtube.com/playlist?list=PLpcLnBtaF5zEyg31pMTz0EKHyqOqfiQnz)
 - Contenu généré par IA : Gemini, nano banana version 2, requête utilisée : Une affiche pour un jeu Lovecraft se passant à Arkham City dans les années 1920. L'affiche est en noir et blanc. On peut voir une voiture sur une route isolée avec Arkham à l'horizon. Il y a du brouillard et des nuages de tonnerres
+- Contenu généré par IA : Gemini, nano banana version 2, requête utilisée : Avec le même esthétique et format, j'aimerais une image des rue des la ville avec l'Université de Miskatonic à l'horizon
+- - Contenu généré par IA : Gemini, nano banana version 2, requête utilisée : Toujours avec le même esthétique, j'aimerais une image de la bibliothèque de l'Université de Miskatonic la nuit
