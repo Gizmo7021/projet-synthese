@@ -1,3 +1,4 @@
+<img width="1920" height="1080" alt="Title Screen" src="https://github.com/user-attachments/assets/69665d7e-b704-41d9-a4b8-4d60dd3ad0df" />
 # Welcome to Arkham
 
 Phrase choc : Le chaos rampe entre nos murs
@@ -64,7 +65,8 @@ Ce qui est important pour ce public : avoir peur, explorer et respecter l'oeuvre
 
 - Croquis de l'interface (écran principal, HUD, menu) :
 
-Insérez l'image ici
+<img width="1920" height="1080" alt="Title Screen" src="https://github.com/user-attachments/assets/5ed0075a-8c5e-49f2-827c-6c30b7640a2c" />
+
 
 - Diagramme des mécaniques ou phases de jeu (phases, conditions de transition, victoire et défaite) :
 
