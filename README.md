@@ -23,7 +23,7 @@ Ce qui est important pour ce public : avoir peur, explorer et respecter l'oeuvre
 
 - Catégorie et genre : survival horror, open-world
 - Plateforme(s) : XBox, PS, Steam
-- Le concept en une phrase (un personnage, un objectif, un obstacle) : le protagoniste (Oswald Percival Lipholt comme nom de base) est un jeune homme qui emmenage à Arkham après la mort de son oncle. Après avoir découvert les recherches étranges de se dernier, il decide de continuer ce que son oncle à commencé et se retrouve prisonnier d'un jeu où il n'est qu'un simple pion
+- Le concept en une phrase (un personnage, un objectif, un obstacle) : le protagoniste (Oswald Percival Lipholt comme nom de base) est un jeune homme qui emmenage à Arkham après la mort de son oncle. Après avoir découvert les recherches étranges de se dernier, il décide de continuer ce que son oncle à commencé et se retrouve prisonnier d'un jeu où il n'est qu'un simple pion.
 - Durée d'une partie et rejouabilité (pourquoi recommencer ?) : au  moins 45-60 minute au minimum, peut être plus. Collecter des preuves que l'on a manqué, voir si il y a eu des changements dans l'environnement (ex: la Couleur Tombée du Ciel s'est-elle propagée?, les Mi-Gos sont-ils encore présent à la ferme d'Akeley)
 
 ### Les éléments importants appliqués au projet
@@ -58,7 +58,7 @@ Ce qui est important pour ce public : avoir peur, explorer et respecter l'oeuvre
     - Quel est le lien avec le projet? L'idée est de donner un feeling d'un film noir et blanc des années 1920. Les teintes désaturées peuvent donner une ambiance surnaturelle. La couleur est intruse, comme si la réalité était refaite par des forces surnaturelles (ex: la Couleur)
 - Typographies (au moins 2 graisses, pour le titre et l'interface) : Titre: Prodelt Co Condensed. Interface: Old Newspaper Types. Dialogue de Nyarlatothep: R'lyehain
     - Quel est le lien avec le projet? Pour le titre, Prodelt Co Condensed donne un peu le feeling d'un typographie des années 20, mais en même temps elle donne une vibe un peu ancienne. Elle ressemble aussi un peu à une écriture de panneau qui dit le nom d'une ville. Pour l'interface, Old Newspaper Types réplique le srtyle d'un vieil article de journal. Le jeu est littéralement un jeu d'enquête. En plus, à chaque début de journée, le joueur reçoit un article de journal qui parle d'événement paranormaux. Le R'lyehain est le la langage utilisé par le culte de Cthulhu. Lorsqu'une horreur cosmique entre en connexion avec le joueur, ses dialogues sont affichés en R'lyehain
-- Ambiance sonore et musique : Je dirais une ambiance qui donne vraiment l'impression que l'on est pas seul et quelque chose qui peut ressembler à une détresse psychologique. Je dirais une ambiance et musique similaire à Slender: The Arrival et Silent Hill. Par contre, je rajouterais beacoup de basse tonalité pour donner l'impression que quelque chose de grand et ancien est à Arkham, un peu comme le thème de Doom: The Dark Ages
+- Ambiance sonore et musique : Je dirais une ambiance qui donne vraiment l'impression que l'on est pas seul et quelque chose qui peut ressembler à une détresse psychologique. Je rajouterais beaucoup de basse tonalité pour donner l'impression que quelque chose de grand et ancien est à Arkham
 
 ## 4. La maquette
 
@@ -128,6 +128,5 @@ Insérez l'image ici
 
 - « Silent Hill 2 Live Wallpaper », par Motion Backgrounds, [Motion Backgrounds](https://motionbgs.com/), [Konami Digital Entertainment Inc](https://www.konami.com/games/us/en/)
 - « Ghost of Tsushima Resized », par Twinfinite, [Twinifinite](https://twinfinite.net/), [Sucker Punch Productions](https://www.suckerpunch.com/)
-- « When the Shadows First Lenghten », par Finishing Move Inc, [Finishing Move Inc](https://www.finishingmoveinc.com/), [Bethesda](https://bethesda.net/en-US)
-- « Black Fairy », par Akira Yamaoka, [Akira Yamoaka](https://www.akirayamaoka.com/), [Konami Digital Entertainment Inc](https://www.konami.com/games/us/en/)
+- « Unspeakable - Dark Ambient Music - Immersive Lovecraftian Horror Atmosphere », par Allan Ariza [Allen Ariza](https://www.youtube.com/@AllanArizaMusic), [Dystopian Echoes](https://www.youtube.com/playlist?list=PLpcLnBtaF5zEyg31pMTz0EKHyqOqfiQnz)
 - Contenu généré par IA : Gemini, nano banana version 2, requête utilisée : Une affiche pour un jeu Lovecraft se passant à Arkham City dans les années 1920. L'affiche est en noir et blanc. On peut voir une voiture sur une route isolée avec Arkham à l'horizon. Il y a du brouillard et des nuages de tonnerres
