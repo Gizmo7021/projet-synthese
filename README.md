@@ -66,7 +66,7 @@ Ce qui est important pour ce public : avoir peur, explorer et respecter l'oeuvre
 
 <img width="1920" height="1080" alt="Title Screen" src="https://github.com/user-attachments/assets/d6d196be-ed03-4a49-8cd4-b0026735b27c" />
 
-
+<img width="1920" height="1080" alt="Menu" src="https://github.com/user-attachments/assets/4921dd84-780c-46f5-8d66-f0997422958f" />
 
 
 - Diagramme des mécaniques ou phases de jeu (phases, conditions de transition, victoire et défaite) :
