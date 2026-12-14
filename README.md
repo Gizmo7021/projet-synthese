@@ -68,6 +68,7 @@ Ce qui est important pour ce public : avoir peur, explorer et respecter l'oeuvre
 
 <img width="1920" height="1080" alt="Menu" src="https://github.com/user-attachments/assets/4921dd84-780c-46f5-8d66-f0997422958f" />
 
+<img width="1920" height="1080" alt="HUD" src="https://github.com/user-attachments/assets/3bf43020-4c79-4f7f-b1bf-1f8e4ac94ce1" />
 
 - Diagramme des mécaniques ou phases de jeu (phases, conditions de transition, victoire et défaite) :
 
@@ -135,3 +136,4 @@ Insérez l'image ici
 - Contenu généré par IA : Gemini, nano banana version 2, requête utilisée : Une affiche pour un jeu Lovecraft se passant à Arkham City dans les années 1920. L'affiche est en noir et blanc. On peut voir une voiture sur une route isolée avec Arkham à l'horizon. Il y a du brouillard et des nuages de tonnerres
 - Contenu généré par IA : Gemini, nano banana version 2, requête utilisée : Avec le même esthétique et format, j'aimerais une image des rue des la ville avec l'Université de Miskatonic à l'horizon
 - Contenu généré par IA : Gemini, nano banana version 2, requête utilisée : Toujours avec le même esthétique, j'aimerais une image de la bibliothèque de l'Université de Miskatonic la nuit
+- Contenu généré par IA : Gemini, nano banana version 2, requête utilisée : Encore avec la même esthétique, j'ai besoin d'une image du même style qu'une screenshot d'un jeu vidéo à la première personne. Il y a quelqu'un derrière un comptoire
