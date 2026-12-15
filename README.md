@@ -47,7 +47,7 @@ Ce qui est important pour ce public : avoir peur, explorer et respecter l'oeuvre
 
 ### En quoi le concept répond aux attentes du public
 
-...
+Les joueurs qui aiment les jeux open world désire avoir le choix de quelles mission faire, de se déplacer comme ils veulent et des options de personnalisation. Les joueurs qui aiment les jeux d'horreur ont des séquences de course poursuite avec une ambiance terrifiante et un personnage vulnérable. Les fans de Lovecraft ont un jeu qui adapte ses multiples nouvelles où le joueur sombre de plus en plus dans la folie et ne peux pas y échapper
 
 ## 3. La direction artistique (moodboard)
 
