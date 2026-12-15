@@ -72,7 +72,7 @@ Ce qui est important pour ce public : avoir peur, explorer et respecter l'oeuvre
 
 - Diagramme des mécaniques ou phases de jeu (phases, conditions de transition, victoire et défaite) :
 
-Insérez l'image ici
+<img width="1642" height="632" alt="Phase de jeu drawio" src="https://github.com/user-attachments/assets/8c956caa-67d5-41a9-864b-bc181baf98f8" />
 
 ## 5. Le plan de développement
 
