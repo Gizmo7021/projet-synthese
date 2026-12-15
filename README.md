@@ -109,7 +109,7 @@ Ce qui est important pour ce public : avoir peur, explorer et respecter l'oeuvre
 
 ### Les risques
 
-- Risque 1 : ... (solution : ...)
+- Risque 1 : bugs qui ruinent l'expérience (solution : mise à jours pour les rertirer, adaptation de certains bugs pour qu'ils fassent partie de l'expérience)
 - Risque 2 : ... (solution : ...)
 
 ## 6. Le plan de financement
