@@ -110,7 +110,7 @@ Les joueurs qui aiment les jeux open world désire avoir le choix de quelles mis
 ### Les risques
 
 - Risque 1 : bugs qui ruinent l'expérience (solution : mise à jours pour les rertirer, adaptation de certains bugs pour qu'ils fassent partie de l'expérience)
-- Risque 2 : ... (solution : ...)
+- Risque 2 : la création du jeu prend trop de temps (solution : sortir les éléments par ordre de priorité dans l'histoire. Arkham sort en premier avec Kingsport et d'autres villes autour. Dunwich, qui est à l'autre bout du Massachussets, peut être ajoutté plus tard)
 
 ## 6. Le plan de financement
 
