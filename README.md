@@ -31,7 +31,7 @@ Ce qui est important pour ce public : avoir peur, explorer et respecter l'oeuvre
 <!-- Au minimum 4 éléments présentés : au moins fun, flow, mécaniques ou boucle/phases de jeu, agentivité ou narration -->
 
 - **Le fun** (source de plaisir pour ce type de joueur, sans utiliser le mot fun) : explorer, avoir peur, personnaliser son personnage, découvrire des secrets et des objets, avoir des récompenses
-- **Le flow** (comment le défi s'équilibre avec les capacités du joueur) : ...
+- **Le flow** (comment le défi s'équilibre avec les capacités du joueur) : plus le joueur progresse, plus les conséquences dur sa santé mentale son grande
 - **Les mécaniques** :
     - Objectif, condition de victoire, condition de défaite : Trouver des preuves pour continuer l'enquête et découvrir ce que cache les lieux "hantés", sortir indemne avec les preuves principales du pétrin de lequel on se met, mourir ou être coromnpu par l'ennemi parce qu'on y fait face trop longtemps
     - Mécanique cœur : Le joueur doit se déplacer pour aller à différents lieu du Lovecraft County. Il peut le faire à pied, en train ou en voiture. En se promenant, il rencontre des personnages qui l'incitent à apprendre plus des évènements étranges. Il doit alors chercher pour trouver l'endroit où l'évènement a eu lieu. Un fois l'endroit trouvé, le joueur doit explorer pour trouver des preuves à rajouter à l'enquête de son oncle. Il se retrouve victimes d'évènements surnaturels et doit s'échapper. Ensuite, il doit rajouter les preuves au reste
