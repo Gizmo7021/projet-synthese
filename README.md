@@ -125,8 +125,8 @@ Les joueurs qui aiment les jeux open world désire avoir le choix de quelles mis
 ## 7. La conclusion
 
 - Ce qui rend le projet innovant : Nyarlatothep comme antagoniste principal, des phases de jeux plutôt mundane, énormément de nouvelles sont adaptées comme niveaux dans le jeu
-- Ce qui le distingue de la concurrence : Cthulhu n'est pas l'antagoniste principal et beaucoup de personnalisation pour le joueur (le joueur peut aussi créer sa propres identité au cours du jeu)
-- Pourquoi il pourrait attirer des contributeurs : ...
+- Ce qui le distingue de la concurrence : Cthulhu n'est pas l'antagoniste principal et beaucoup de personnalisation pour le joueur (le joueur peut aussi créer sa propres identité au cours du jeu), le DLC permet de jouer un monstre d'horreur
+- Pourquoi il pourrait attirer des contributeurs : Je donne relativement beaucoup d'agentivité (même s'il y a une seule fin), le DLC change la perspective du joueur, les éléemnts de personnalisation peuvent rajoutter du plaisir et je rajoute les contributeurs comme NPCs du Lovecraft County 
 
 ## 8. Sources et crédits
 
