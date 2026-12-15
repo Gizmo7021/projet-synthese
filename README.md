@@ -30,7 +30,7 @@ Ce qui est important pour ce public : avoir peur, explorer et respecter l'oeuvre
 
 <!-- Au minimum 4 éléments présentés : au moins fun, flow, mécaniques ou boucle/phases de jeu, agentivité ou narration -->
 
-- **Le fun** (source de plaisir pour ce type de joueur, sans utiliser le mot fun) : ...
+- **Le fun** (source de plaisir pour ce type de joueur, sans utiliser le mot fun) : explorer, avoir peur, personnaliser son personnage, découvrire des secrets et des objets, avoir des récompenses
 - **Le flow** (comment le défi s'équilibre avec les capacités du joueur) : ...
 - **Les mécaniques** :
     - Objectif, condition de victoire, condition de défaite : Trouver des preuves pour continuer l'enquête et découvrir ce que cache les lieux "hantés", sortir indemne avec les preuves principales du pétrin de lequel on se met, mourir ou être coromnpu par l'ennemi parce qu'on y fait face trop longtemps
