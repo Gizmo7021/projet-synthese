@@ -1,7 +1,6 @@
 # Welcome to Arkham
 
-Phrase choc : Le chaos rampe entre nos murs
-
+Phrase choc : Est-il mieux de vivre dans l'ignorance ou de chercher une vérité au prix de votre vie
 - Type de projet : jeu vidéo
 - Auteur : Adèle Bordeleau
 
