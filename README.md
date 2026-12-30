@@ -2,7 +2,7 @@
 
 Phrase choc : Est-il mieux de vivre dans l'ignorance ou de chercher la vérité au prix de votre vie?
 - Type de projet : jeu vidéo
-- Auteur : Adèle Bordeleau
+- Auteur : Gizmo7021
 
 ## 1. L'analyse des besoins
 
